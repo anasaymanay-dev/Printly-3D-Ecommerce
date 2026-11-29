@@ -411,7 +411,10 @@ function addToWishList() {
 
   wishlistProductsData.push(product);
 
-  localStorage.setItem("wishlistProducts", JSON.stringify(wishlistProductsData));
+  localStorage.setItem(
+    "wishlistProducts",
+    JSON.stringify(wishlistProductsData),
+  );
 
   document.getElementById("wishlist-btn").classList.add("active");
 

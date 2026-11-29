@@ -4,6 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/png" href="./assets/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
@@ -13,34 +19,38 @@
     />
     <link rel="stylesheet" href="css/index.css" />
     <link rel="stylesheet" href="css/style.css" />
-    <title>Printly</title>
+    <title>Hetta</title>
   </head>
   <body>
     <!-- start header -->
     <header>
       <div class="container">
         <a href="index.html" class="logo">
-          <img src="./assets/icon.png" alt="Printly" />
-          <p>
-            Printly<br />
-            <span>Ideas Into Reality</span>
-          </p>
+          <img src="./assets/test.PNG" alt="Hetta" />
         </a>
 
         <nav id="main-nav">
           <div class="mobile-nav-header">
-            <h2>Printly</h2>
-            <button id="close-nav" aria-label="Close Menu">
+            <h2 data-i18n="logo">Hetta</h2>
+            <button
+              id="close-nav"
+              aria-label="Close Menu"
+              data-i18n-aria="closeMenu"
+            >
               <i class="fa-solid fa-xmark"></i>
             </button>
           </div>
 
           <ul>
-            <li><a href="index.html" class="active">Home</a></li>
-            <li><a href="products.html">Shop</a></li>
-            <li><a href="categories.html">Categories</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li>
+              <a href="index.html" class="active" data-i18n="home">Home</a>
+            </li>
+            <li><a href="products.html" data-i18n="shop">Shop</a></li>
+            <li>
+              <a href="categories.html" data-i18n="categories">Categories</a>
+            </li>
+            <li><a href="about.html" data-i18n="about">About</a></li>
+            <li><a href="contact.html" data-i18n="contact">Contact</a></li>
           </ul>
         </nav>
 
@@ -49,13 +59,13 @@
         <div class="header-icons">
           <!-- Search -->
           <div class="header-action">
-            <button id="search-btn" aria-label="Search">
+            <button id="search-btn" aria-label="Search" data-i18n-aria="search">
               <i class="fa-solid fa-magnifying-glass"></i>
             </button>
 
             <div class="search-box" id="search-box">
               <div class="panel-header">
-                <h2>Search</h2>
+                <h2 data-i18n="search">Search</h2>
 
                 <button class="close-panel" id="close-search">
                   <i class="fa-solid fa-xmark"></i>
@@ -63,14 +73,20 @@
               </div>
 
               <div class="search-input">
-                <input type="text" placeholder="Search products..." />
+                <input
+                  type="text"
+                  placeholder="Search products..."
+                  data-i18n-placeholder="searchPlaceholder"
+                />
                 <button>
                   <i class="fa-solid fa-magnifying-glass"></i>
                 </button>
               </div>
 
               <div class="search-section">
-                <h3 class="search-section-title">SEARCH RESULT</h3>
+                <h3 class="search-section-title" data-i18n="searchResult">
+                  SEARCH RESULT
+                </h3>
 
                 <div class="search-result">
                   <!-- <a href="product.html" class="search-product">
@@ -104,14 +120,18 @@
 
           <!-- Wishlist -->
           <div class="header-action">
-            <button id="heart-btn" aria-label="Wishlist">
+            <button
+              id="heart-btn"
+              aria-label="Wishlist"
+              data-i18n-aria="wishlist"
+            >
               <i class="fa-regular fa-heart"></i>
               <span id="heart-count">0</span>
             </button>
 
             <div class="side-box love-box" id="love-box">
               <div class="panel-header">
-                <h2>Wishlist</h2>
+                <h2 data-i18n="wishlist">Wishlist</h2>
 
                 <button class="close-panel" id="close-love">
                   <i class="fa-solid fa-xmark"></i>
@@ -119,13 +139,19 @@
               </div>
               <div class="wishlist-products" id="wishlist-products"></div>
 
-              <a href="products.html" class="panel-btn"> Explore Products </a>
+              <a
+                href="products.html"
+                class="panel-btn"
+                data-i18n="exploreProducts"
+              >
+                Explore Products
+              </a>
             </div>
           </div>
 
           <!-- cart -->
           <div class="header-action">
-            <button id="cart-btn" aria-label="cart">
+            <button id="cart-btn" aria-label="cart" data-i18n-aria="yourCart">
               <i class="fa-solid fa-cart-shopping"></i>
 
               <span id="cart-count">0</span>
@@ -133,7 +159,7 @@
 
             <div class="side-box cart-box" id="cart-box">
               <div class="panel-header">
-                <h2>Your cart</h2>
+                <h2 data-i18n="yourCart">Your cart</h2>
 
                 <button class="close-panel" id="close-cart">
                   <i class="fa-solid fa-xmark"></i>
@@ -144,30 +170,40 @@
 
               <div class="cart-summary">
                 <div class="cart-subtotal">
-                  <span>Subtotal</span>
+                  <span data-i18n="subtotal">Subtotal</span>
                   <strong></strong>
                 </div>
 
                 <div class="cart-shipping">
-                  <span>Shipping</span>
+                  <span data-i18n="shipping">Shipping</span>
                   <strong></strong>
                 </div>
 
                 <div class="cart-total">
-                  <span>Total</span>
+                  <span data-i18n="total">Total</span>
                   <strong></strong>
                 </div>
 
                 <a href="checkout.html" class="checkout-btn">
-                  Proceed to Checkout
+                  <span data-i18n="checkout">Proceed to Checkout</span>
                 </a>
               </div>
             </div>
           </div>
           <div class="header-action">
-            <button id="burger-btn" class="burger-btn" aria-label="Open Menu">
+            <button
+              id="burger-btn"
+              class="burger-btn"
+              aria-label="Open Menu"
+              data-i18n-aria="openMenu"
+            >
               <i class="fa-solid fa-bars"></i>
             </button>
+          </div>
+
+          <!-- Language -->
+          <div class="header-action">
+            <button id="language-btn" class="language-btn">AR</button>
           </div>
         </div>
       </div>
@@ -177,7 +213,7 @@
     <section class="hero" id="hero">
       <div class="container">
         <div class="hero-content">
-          <div class="hero-subtitle">
+          <div class="hero-subtitle" data-i18n="heroSubtitle">
             <span>Functional</span>
             <span>•</span>
             <span>Stylish</span>
@@ -185,13 +221,13 @@
             <span>Made for You</span>
           </div>
 
-          <h1>
+          <h1 data-i18n-html="heroTitle">
             Custom 3D Printed
             <br />
             Products for <span>Your World</span>
           </h1>
 
-          <p>
+          <p data-i18n-html="heroDescription">
             From home decor to car accessories, we turn your
             <br />
             ideas into high-quality 3D printed products.
@@ -199,11 +235,17 @@
 
           <div class="hero-buttons">
             <a href="products.html" class="hero-btn primary-btn">
-              Shop Now
+              <span data-i18n="shopNow">Shop Now</span>
               <i class="fa-solid fa-arrow-right"></i>
             </a>
 
-            <a href="about.html" class="hero-btn secondary-btn"> Learn More </a>
+            <a
+              href="about.html"
+              class="hero-btn secondary-btn"
+              data-i18n="learnMore"
+            >
+              Learn More
+            </a>
           </div>
         </div>
       </div>
@@ -213,10 +255,10 @@
     <section class="products-section">
       <div class="container">
         <div class="section-header">
-          <h2>Products</h2>
+          <h2 data-i18n="products">Products</h2>
 
           <a href="products.html">
-            View All
+            <span data-i18n="viewAll">View All</span>
             <i class="fa-solid fa-arrow-right"></i>
           </a>
         </div>
@@ -230,9 +272,9 @@
       <div class="footer-container">
         <!-- Brand -->
         <div class="footer-brand">
-          <a href="index.html" class="footer-logo"> Print<span>ly</span> </a>
+          <a href="index.html" class="footer-logo" data-i18n="logo"> Hetta </a>
 
-          <p>
+          <p data-i18n="footerDescription">
             Turning ideas into reality with custom 3D printed products made for
             your world.
           </p>
@@ -258,33 +300,33 @@
 
         <!-- Quick Links -->
         <div class="footer-column">
-          <h3>Quick Links</h3>
+          <h3 data-i18n="quickLinks">Quick Links</h3>
 
-          <a href="index.html">Home</a>
-          <a href="products.html">Shop</a>
-          <a href="categories.html">Categories</a>
-          <a href="about.html">About Us</a>
-          <a href="contact.html">Contact</a>
+          <a href="index.html" data-i18n="home">Home</a>
+          <a href="products.html" data-i18n="shop">Shop</a>
+          <a href="categories.html" data-i18n="categories">Categories</a>
+          <a href="about.html" data-i18n="aboutUs">About Us</a>
+          <a href="contact.html" data-i18n="contact">Contact</a>
         </div>
 
         <!-- Categories -->
         <div class="footer-column">
-          <h3>Categories</h3>
+          <h3 data-i18n="categories">Categories</h3>
 
-          <a href="#">Desk Accessories</a>
-          <a href="#">Home Decor</a>
-          <a href="#">Gaming</a>
-          <a href="#">Kitchen</a>
-          <a href="#">Custom Prints</a>
+          <a href="#" data-i18n="deskAccessories">Desk Accessories</a>
+          <a href="#" data-i18n="homeDecor">Home Decor</a>
+          <a href="#" data-i18n="gaming">Gaming</a>
+          <a href="#" data-i18n="kitchen">Kitchen</a>
+          <a href="#" data-i18n="customPrints">Custom Prints</a>
         </div>
 
         <!-- Contact -->
         <div class="footer-column footer-contact">
-          <h3>Get In Touch</h3>
+          <h3 data-i18n="getInTouch">Get In Touch</h3>
 
           <p>
             <i class="fa-solid fa-location-dot"></i>
-            Egypt
+            <span data-i18n="egypt">Egypt</span>
           </p>
 
           <p>
@@ -300,11 +342,11 @@
       </div>
 
       <div class="footer-bottom">
-        <p>© 2026 Printly. All rights reserved.</p>
+        <p data-i18n="copyright">© 2026 Printly. All rights reserved.</p>
 
         <div>
-          <a href="#">Privacy Policy</a>
-          <a href="#">Terms & Conditions</a>
+          <a href="#" data-i18n="privacyPolicy">Privacy Policy</a>
+          <a href="#" data-i18n="terms">Terms & Conditions</a>
         </div>
       </div>
     </footer>
@@ -312,5 +354,6 @@
     <script src="js/panals.js"></script>
     <script type="module" src="js/search.js"></script>
     <script type="module" src="js/main.js"></script>
+    <script src="js/language.js"></script>
   </body>
 </html>

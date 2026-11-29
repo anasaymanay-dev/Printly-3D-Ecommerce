@@ -14,34 +14,40 @@
     <link rel="stylesheet" href="css/index.css" />
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/products.css" />
-    <title>Printly</title>
+    <title></title>
   </head>
   <body>
     <!-- start header -->
     <header>
       <div class="container">
         <a href="index.html" class="logo">
-          <img src="./assets/icon.png" alt="Printly" />
-          <p>
-            Printly<br />
-            <span>Ideas Into Reality</span>
-          </p>
+          <img src="./assets/test.PNG" alt="Hetta" />
         </a>
 
         <nav id="main-nav">
           <div class="mobile-nav-header">
-            <h2>Printly</h2>
-            <button id="close-nav" aria-label="Close Menu">
+            <h2>Heta</h2>
+            <button
+              id="close-nav"
+              aria-label="Close Menu"
+              data-i18n-aria="closeMenu"
+            >
               <i class="fa-solid fa-xmark"></i>
             </button>
           </div>
 
           <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="products.html" class="active">Shop</a></li>
-            <li><a href="categories.html">Categories</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li>
+              <a href="index.html" data-i18n="home">Home</a>
+            </li>
+            <li>
+              <a href="products.html" class="active" data-i18n="shop">Shop</a>
+            </li>
+            <li>
+              <a href="categories.html" data-i18n="categories">Categories</a>
+            </li>
+            <li><a href="about.html" data-i18n="about">About</a></li>
+            <li><a href="contact.html" data-i18n="contact">Contact</a></li>
           </ul>
         </nav>
 
@@ -50,13 +56,13 @@
         <div class="header-icons">
           <!-- Search -->
           <div class="header-action">
-            <button id="search-btn" aria-label="Search">
+            <button id="search-btn" aria-label="Search" data-i18n-aria="search">
               <i class="fa-solid fa-magnifying-glass"></i>
             </button>
 
             <div class="search-box" id="search-box">
               <div class="panel-header">
-                <h2>Search</h2>
+                <h2 data-i18n="search">Search</h2>
 
                 <button class="close-panel" id="close-search">
                   <i class="fa-solid fa-xmark"></i>
@@ -64,14 +70,20 @@
               </div>
 
               <div class="search-input">
-                <input type="text" placeholder="Search products..." />
+                <input
+                  type="text"
+                  placeholder="Search products..."
+                  data-i18n-placeholder="searchPlaceholder"
+                />
                 <button>
                   <i class="fa-solid fa-magnifying-glass"></i>
                 </button>
               </div>
 
               <div class="search-section">
-                <h3 class="search-section-title">SEARCH RESULT</h3>
+                <h3 class="search-section-title" data-i18n="searchResult">
+                  SEARCH RESULT
+                </h3>
 
                 <div class="search-result">
                   <!-- <a href="product.html" class="search-product">
@@ -105,14 +117,18 @@
 
           <!-- Wishlist -->
           <div class="header-action">
-            <button id="heart-btn" aria-label="Wishlist">
+            <button
+              id="heart-btn"
+              aria-label="Wishlist"
+              data-i18n-aria="wishlist"
+            >
               <i class="fa-regular fa-heart"></i>
               <span id="heart-count">0</span>
             </button>
 
             <div class="side-box love-box" id="love-box">
               <div class="panel-header">
-                <h2>Wishlist</h2>
+                <h2 data-i18n="wishlist">Wishlist</h2>
 
                 <button class="close-panel" id="close-love">
                   <i class="fa-solid fa-xmark"></i>
@@ -120,13 +136,19 @@
               </div>
               <div class="wishlist-products" id="wishlist-products"></div>
 
-              <a href="products.html" class="panel-btn"> Explore Products </a>
+              <a
+                href="products.html"
+                class="panel-btn"
+                data-i18n="exploreProducts"
+              >
+                Explore Products
+              </a>
             </div>
           </div>
 
           <!-- cart -->
           <div class="header-action">
-            <button id="cart-btn" aria-label="cart">
+            <button id="cart-btn" aria-label="cart" data-i18n-aria="yourCart">
               <i class="fa-solid fa-cart-shopping"></i>
 
               <span id="cart-count">0</span>
@@ -134,7 +156,7 @@
 
             <div class="side-box cart-box" id="cart-box">
               <div class="panel-header">
-                <h2>Your cart</h2>
+                <h2 data-i18n="yourCart">Your cart</h2>
 
                 <button class="close-panel" id="close-cart">
                   <i class="fa-solid fa-xmark"></i>
@@ -145,30 +167,40 @@
 
               <div class="cart-summary">
                 <div class="cart-subtotal">
-                  <span>Subtotal</span>
+                  <span data-i18n="subtotal">Subtotal</span>
                   <strong></strong>
                 </div>
 
                 <div class="cart-shipping">
-                  <span>Shipping</span>
+                  <span data-i18n="shipping">Shipping</span>
                   <strong></strong>
                 </div>
 
                 <div class="cart-total">
-                  <span>Total</span>
+                  <span data-i18n="total">Total</span>
                   <strong></strong>
                 </div>
 
                 <a href="checkout.html" class="checkout-btn">
-                  Proceed to Checkout
+                  <span data-i18n="checkout">Proceed to Checkout</span>
                 </a>
               </div>
             </div>
           </div>
           <div class="header-action">
-            <button id="burger-btn" class="burger-btn" aria-label="Open Menu">
+            <button
+              id="burger-btn"
+              class="burger-btn"
+              aria-label="Open Menu"
+              data-i18n-aria="openMenu"
+            >
               <i class="fa-solid fa-bars"></i>
             </button>
+          </div>
+
+          <!-- Language -->
+          <div class="header-action">
+            <button id="language-btn" class="language-btn">AR</button>
           </div>
         </div>
       </div>
@@ -176,40 +208,55 @@
     <!-- end header -->
 
     <main>
+      <!-- Shop Hero -->
       <section class="shop-hero">
         <div class="container">
           <div class="shop-hero-content">
-            <span class="shop-label">PRINTLY SHOP</span>
+            <span class="shop-label" data-i18n="shopLabel"> PRINTLY SHOP </span>
 
-            <h1>Find Something <span>Worth Printing</span></h1>
+            <h1 data-i18n-html="shopHeroTitle">
+              Find Something <span>Worth Printing</span>
+            </h1>
 
-            <p>
+            <p data-i18n="shopHeroDescription">
               Explore our collection of creative 3D printed products made to
               bring your ideas into reality.
             </p>
 
             <div class="breadcrumb">
-              <a href="./index.html">Home</a>
+              <a href="./index.html" data-i18n="breadcrumbHome"> Home </a>
+
               <i class="fa-solid fa-chevron-right"></i>
-              <span>Shop</span>
+
+              <span data-i18n="breadcrumbShop">Shop</span>
             </div>
           </div>
         </div>
       </section>
+
+      <!-- Products Section -->
       <section class="products-section">
         <div class="container">
           <div class="products-header">
             <div>
-              <span class="section-label">OUR COLLECTION</span>
-              <h2>All Products</h2>
-              <p>Discover our latest 3D printed products.</p>
+              <span class="section-label" data-i18n="collectionLabel">
+                OUR COLLECTION
+              </span>
+
+              <h2 data-i18n="allProducts">All Products</h2>
+
+              <p data-i18n="latestProductsDescription">
+                Discover our latest 3D printed products.
+              </p>
             </div>
 
             <div class="products-count">
-              <span id="products-count">0</span> Products
+              <span id="products-count">0</span>
+              <span data-i18n="productCountLabel">Products</span>
             </div>
           </div>
 
+          <!-- Products Tools -->
           <div class="products-tools">
             <div class="products-search">
               <i class="fa-solid fa-magnifying-glass"></i>
@@ -218,38 +265,72 @@
                 type="text"
                 id="products-search"
                 placeholder="Search products..."
+                data-i18n-placeholder="productsSearchPlaceholder"
               />
             </div>
 
+            <!-- Category Filter -->
             <div class="category-filter">
-              <button class="category-btn active" data-category="all">
+              <button
+                class="category-btn active"
+                data-category="all"
+                data-i18n="filterAll"
+              >
                 All
               </button>
 
-              <button class="category-btn" data-category="home">Home</button>
+              <button
+                class="category-btn"
+                data-category="home"
+                data-i18n="filterHome"
+              >
+                Home
+              </button>
 
-              <button class="category-btn" data-category="desk">Desk</button>
+              <button
+                class="category-btn"
+                data-category="desk"
+                data-i18n="filterDesk"
+              >
+                Desk
+              </button>
 
-              <button class="category-btn" data-category="accessories">
+              <button
+                class="category-btn"
+                data-category="accessories"
+                data-i18n="filterAccessories"
+              >
                 Accessories
               </button>
             </div>
 
+            <!-- Sort Products -->
             <div class="sort-box">
               <select id="sort-products">
-                <option value="default">Sort By</option>
-                <option value="low">Price: Low to High</option>
-                <option value="high">Price: High to Low</option>
-                <option value="name">Name: A-Z</option>
+                <option value="default" data-i18n="sortBy">Sort By</option>
+
+                <option value="low" data-i18n="sortLow">
+                  Price: Low to High
+                </option>
+
+                <option value="high" data-i18n="sortHigh">
+                  Price: High to Low
+                </option>
+
+                <option value="name" data-i18n="sortName">Name: A-Z</option>
               </select>
             </div>
           </div>
 
+          <!-- Products Grid -->
           <div class="products-grid" id="products-grid"></div>
         </div>
       </section>
     </main>
+
     <script src="js/panals.js"></script>
+    <script src="js/language.js"></script>
+
     <script type="module" src="js/search.js"></script>
     <script type="module" src="js/main.js"></script>
   </body>

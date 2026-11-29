@@ -1,5 +1,30 @@
 @import url("https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap");
 
+:root {
+  --primary: #f26a21;
+  --primary-light: #f2b21f;
+  --primary-dark: #b84a0c;
+
+  --light-green: #fff6e7;
+  --dark: #1f2028;
+  --dark-green: #1f2028;
+
+  --background: #fff6e7;
+  --white: #ffffff;
+
+  --text-primary: #1f2028;
+  --text-secondary: #666666;
+
+  --border: #e0e0e0;
+
+  --trans: 0.3s;
+  --panel-width: 50%;
+  --panel-bg: var(--white);
+  --panel-shadow: -10px 0 30px rgba(31, 32, 40, 0.12);
+
+  --danger: #e91e63;
+}
+
 * {
   padding: 0;
   margin: 0;
@@ -7,7 +32,8 @@
 }
 
 body {
-  font-family: sans-serif;
+  font-family: "Cairo", sans-serif;
+  background-color: var(--background);
 }
 
 ul {
@@ -16,21 +42,6 @@ ul {
 
 a {
   text-decoration: none;
-}
-
-:root {
-  --primary: #2e7d32;
-  --primary-light: #66bb6a;
-  --primary-dark: #1b5e20;
-  --light-green: #e8f5e9;
-  --dark: #0f0f0f;
-  --dark-green: #102a19;
-  --background: #f7f5ef;
-  --white: #ffffff;
-  --text-primary: #1a1a1a;
-  --text-secondary: #666666;
-  --border: #e0e0e0;
-  --trans: 0.3s;
 }
 
 .container {

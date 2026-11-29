@@ -214,7 +214,7 @@ function showcartProducts() {
           <div class="cart-product-info">
             <h3>${cartProductsData[i].name}</h3>
 
-            <p><del>${cartProductsData[i].oldPrice}</del>${cartProductsData[i].price}</p>
+            <p><del>EGP${cartProductsData[i].oldPrice}</del>EGP${cartProductsData[i].price}</p>
 
             <div class="cart-product-actions">
               <button class="quantity-btn minus">−</button>

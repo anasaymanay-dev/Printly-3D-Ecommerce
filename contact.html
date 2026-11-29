@@ -21,27 +21,35 @@
     <header>
       <div class="container">
         <a href="index.html" class="logo">
-          <img src="./assets/icon.png" alt="Printly" />
-          <p>
-            Printly<br />
-            <span>Ideas Into Reality</span>
-          </p>
+          <img src="./assets/test.PNG" alt="Hetta" />
         </a>
 
         <nav id="main-nav">
           <div class="mobile-nav-header">
-            <h2>Printly</h2>
-            <button id="close-nav" aria-label="Close Menu">
+            <h2>Heta</h2>
+            <button
+              id="close-nav"
+              aria-label="Close Menu"
+              data-i18n-aria="closeMenu"
+            >
               <i class="fa-solid fa-xmark"></i>
             </button>
           </div>
 
           <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="products.html">Shop</a></li>
-            <li><a href="categories.html">Categories</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html" class="active">Contact</a></li>
+            <li>
+              <a href="index.html" data-i18n="home">Home</a>
+            </li>
+            <li><a href="products.html" data-i18n="shop">Shop</a></li>
+            <li>
+              <a href="categories.html" data-i18n="categories">Categories</a>
+            </li>
+            <li><a href="about.html" data-i18n="about">About</a></li>
+            <li>
+              <a href="contact.html" class="active" data-i18n="contact"
+                >Contact</a
+              >
+            </li>
           </ul>
         </nav>
 
@@ -50,13 +58,13 @@
         <div class="header-icons">
           <!-- Search -->
           <div class="header-action">
-            <button id="search-btn" aria-label="Search">
+            <button id="search-btn" aria-label="Search" data-i18n-aria="search">
               <i class="fa-solid fa-magnifying-glass"></i>
             </button>
 
             <div class="search-box" id="search-box">
               <div class="panel-header">
-                <h2>Search</h2>
+                <h2 data-i18n="search">Search</h2>
 
                 <button class="close-panel" id="close-search">
                   <i class="fa-solid fa-xmark"></i>
@@ -64,14 +72,20 @@
               </div>
 
               <div class="search-input">
-                <input type="text" placeholder="Search products..." />
+                <input
+                  type="text"
+                  placeholder="Search products..."
+                  data-i18n-placeholder="searchPlaceholder"
+                />
                 <button>
                   <i class="fa-solid fa-magnifying-glass"></i>
                 </button>
               </div>
 
               <div class="search-section">
-                <h3 class="search-section-title">SEARCH RESULT</h3>
+                <h3 class="search-section-title" data-i18n="searchResult">
+                  SEARCH RESULT
+                </h3>
 
                 <div class="search-result">
                   <!-- <a href="product.html" class="search-product">
@@ -105,14 +119,18 @@
 
           <!-- Wishlist -->
           <div class="header-action">
-            <button id="heart-btn" aria-label="Wishlist">
+            <button
+              id="heart-btn"
+              aria-label="Wishlist"
+              data-i18n-aria="wishlist"
+            >
               <i class="fa-regular fa-heart"></i>
               <span id="heart-count">0</span>
             </button>
 
             <div class="side-box love-box" id="love-box">
               <div class="panel-header">
-                <h2>Wishlist</h2>
+                <h2 data-i18n="wishlist">Wishlist</h2>
 
                 <button class="close-panel" id="close-love">
                   <i class="fa-solid fa-xmark"></i>
@@ -120,13 +138,19 @@
               </div>
               <div class="wishlist-products" id="wishlist-products"></div>
 
-              <a href="products.html" class="panel-btn"> Explore Products </a>
+              <a
+                href="products.html"
+                class="panel-btn"
+                data-i18n="exploreProducts"
+              >
+                Explore Products
+              </a>
             </div>
           </div>
 
           <!-- cart -->
           <div class="header-action">
-            <button id="cart-btn" aria-label="cart">
+            <button id="cart-btn" aria-label="cart" data-i18n-aria="yourCart">
               <i class="fa-solid fa-cart-shopping"></i>
 
               <span id="cart-count">0</span>
@@ -134,7 +158,7 @@
 
             <div class="side-box cart-box" id="cart-box">
               <div class="panel-header">
-                <h2>Your cart</h2>
+                <h2 data-i18n="yourCart">Your cart</h2>
 
                 <button class="close-panel" id="close-cart">
                   <i class="fa-solid fa-xmark"></i>
@@ -145,30 +169,40 @@
 
               <div class="cart-summary">
                 <div class="cart-subtotal">
-                  <span>Subtotal</span>
+                  <span data-i18n="subtotal">Subtotal</span>
                   <strong></strong>
                 </div>
 
                 <div class="cart-shipping">
-                  <span>Shipping</span>
+                  <span data-i18n="shipping">Shipping</span>
                   <strong></strong>
                 </div>
 
                 <div class="cart-total">
-                  <span>Total</span>
+                  <span data-i18n="total">Total</span>
                   <strong></strong>
                 </div>
 
                 <a href="checkout.html" class="checkout-btn">
-                  Proceed to Checkout
+                  <span data-i18n="checkout">Proceed to Checkout</span>
                 </a>
               </div>
             </div>
           </div>
           <div class="header-action">
-            <button id="burger-btn" class="burger-btn" aria-label="Open Menu">
+            <button
+              id="burger-btn"
+              class="burger-btn"
+              aria-label="Open Menu"
+              data-i18n-aria="openMenu"
+            >
               <i class="fa-solid fa-bars"></i>
             </button>
+          </div>
+
+          <!-- Language -->
+          <div class="header-action">
+            <button id="language-btn" class="language-btn">AR</button>
           </div>
         </div>
       </div>
