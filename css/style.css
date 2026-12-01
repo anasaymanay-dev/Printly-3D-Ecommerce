@@ -152,20 +152,20 @@ nav ul li a:hover::before {
 }
 
 .language-btn {
-  background: transparent;
   border: 1px solid var(--primary) !important;
-  color: var(--primary) !important;
+  color: #fff !important;
   padding: 7px 12px;
   border-radius: 8px;
   cursor: pointer;
   font-size: 14px;
   font-weight: 600;
   transition: 0.3s;
+  background: var(--primary) !important;
 }
 
 .language-btn:hover {
-  background: var(--primary);
-  color: white !important;
+  color: var(--primary) !important;
+  background-color: #fff  !important;
 }
 
 .search-box,
