@@ -60,8 +60,6 @@ const translations = {
     customPrints: "Custom Prints",
     getInTouch: "Get In Touch",
     egypt: "Egypt",
-    privacyPolicy: "Privacy Policy",
-    terms: "Terms & Conditions",
     copyright: "© 2026 Hetta. All rights reserved.",
 
     // Page title
@@ -153,8 +151,6 @@ const translations = {
     customPrints: "تصميمات مخصصة",
     getInTouch: "تواصل معنا",
     egypt: "مصر",
-    privacyPolicy: "سياسة الخصوصية",
-    terms: "الشروط والأحكام",
     copyright: "© 2026 حِتَّة. جميع الحقوق محفوظة.",
 
     // Page title

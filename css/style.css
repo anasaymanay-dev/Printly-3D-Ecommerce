@@ -128,7 +128,7 @@ nav ul li a:hover::before {
 }
 
 .header-action > button:hover i {
-  color: var(--primary-light);
+  color: var(--primary);
   transform: scale(1.1);
   -webkit-transform: scale(1.1);
   -moz-transform: scale(1.1);
@@ -153,8 +153,8 @@ nav ul li a:hover::before {
 
 .language-btn {
   background: transparent;
-  border: 1px solid var(--primary);
-  color: var(--primary);
+  border: 1px solid var(--primary) !important;
+  color: var(--primary) !important;
   padding: 7px 12px;
   border-radius: 8px;
   cursor: pointer;
@@ -165,7 +165,7 @@ nav ul li a:hover::before {
 
 .language-btn:hover {
   background: var(--primary);
-  color: white;
+  color: white !important;
 }
 
 .search-box,
@@ -228,7 +228,7 @@ nav ul li a:hover::before {
 
 .search-input {
   position: relative;
-  margin-bottom: 40px;
+  margin-bottom: 20px;
 }
 
 .search-input input {
@@ -260,8 +260,7 @@ nav ul li a:hover::before {
   height: 100%;
   background-color: var(--primary);
   cursor: pointer;
-  border-top-right-radius: 8px;
-  border-bottom-right-radius: 8px;
+  border-radius: 8px;
   width: 50px;
   position: absolute;
   top: 50%;
@@ -269,6 +268,10 @@ nav ul li a:hover::before {
   transform: translateY(-50%);
   color: var(--text-primary);
   font-size: 19px;
+}
+
+html[dir="rtl"] .search-input button {
+  right: calc(100% - 50px);
 }
 
 .search-input button i {
@@ -1345,12 +1348,14 @@ nav ul li a:hover::before {
   transition: 0.3s;
 }
 
-.footer-column a:hover {
+.footer-column a:hover,
+.footer-contact p:hover {
   color: var(--primary-light);
   transform: translateX(4px);
 }
 
-.footer-contact p {
+.footer-contact p,
+.footer-contact a {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -1373,33 +1378,13 @@ nav ul li a:hover::before {
   padding: 22px 0;
 
   border-top: 1px solid #292929;
-
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
 }
 
 .footer-bottom p {
   margin: 0;
   color: #777;
   font-size: 14px;
-}
-
-.footer-bottom div {
-  display: flex;
-  gap: 25px;
-}
-
-.footer-bottom a {
-  color: #777;
-  text-decoration: none;
-  font-size: 14px;
-  transition: 0.3s;
-}
-
-.footer-bottom a:hover {
-  color: var(--primary-light);
+  text-align: center;
 }
 
 @media (max-width: 900px) {
@@ -1414,17 +1399,19 @@ nav ul li a:hover::before {
     grid-template-columns: 1fr;
     padding: 50px 0 40px;
     gap: 35px;
-    /* text-align: center; */
+    text-align: center;
   }
 
   .footer-brand > p {
     max-width: 100%;
   }
 
-  .footer-bottom div {
-    text-align: center;
-    flex-direction: column;
-    gap: 10px;
+  .footer-social {
+    justify-content: center;
+  }
+
+  .footer-column {
+    align-items: center;
   }
 }
 /* end footer */

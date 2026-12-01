@@ -93,6 +93,16 @@ a {
   animation: spin 1s linear infinite;
 }
 
+/* Arabic Direction */
+html[dir="rtl"] .fa-arrow-right {
+  transform: rotate(180deg);
+}
+
+/* English Direction */
+html[dir="ltr"] .fa-arrow-right {
+  transform: rotate(0deg);
+}
+
 @keyframes spin {
   from {
     transform: rotate(0deg);
