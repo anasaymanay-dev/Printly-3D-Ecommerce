@@ -137,7 +137,7 @@ function showProducts(data) {
             EGP ${data[i].price}
           </p>
 
-          <button class="add-cart-btn ${testInCart ? "disabled" : ""}" data-id="${data[i].id}">
+          <button data-i18n="addToCart" class="add-cart-btn ${testInCart ? "disabled" : ""}" data-id="${data[i].id}">
             Add to cart
           </button>
         </div>

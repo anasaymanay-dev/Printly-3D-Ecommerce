@@ -14,8 +14,9 @@
     <link rel="stylesheet" href="css/index.css" />
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/contact.css" />
-    <title>Printly</title>
+    <title data-i18n="contactPageTitle">Contact | Hetta</title>
   </head>
+
   <body>
     <!-- start header -->
     <header>
@@ -26,7 +27,8 @@
 
         <nav id="main-nav">
           <div class="mobile-nav-header">
-            <h2>Heta</h2>
+            <h2 data-i18n="logo">Hetta</h2>
+
             <button
               id="close-nav"
               aria-label="Close Menu"
@@ -40,15 +42,19 @@
             <li>
               <a href="index.html" data-i18n="home">Home</a>
             </li>
-            <li><a href="products.html" data-i18n="shop">Shop</a></li>
+            <li>
+              <a href="products.html" data-i18n="shop">Shop</a>
+            </li>
             <li>
               <a href="categories.html" data-i18n="categories">Categories</a>
             </li>
-            <li><a href="about.html" data-i18n="about">About</a></li>
             <li>
-              <a href="contact.html" class="active" data-i18n="contact"
-                >Contact</a
-              >
+              <a href="about.html" data-i18n="about">About</a>
+            </li>
+            <li>
+              <a href="contact.html" class="active" data-i18n="contact">
+                Contact
+              </a>
             </li>
           </ul>
         </nav>
@@ -66,7 +72,12 @@
               <div class="panel-header">
                 <h2 data-i18n="search">Search</h2>
 
-                <button class="close-panel" id="close-search">
+                <button
+                  class="close-panel"
+                  id="close-search"
+                  aria-label="Close Search"
+                  data-i18n-aria="closeSearch"
+                >
                   <i class="fa-solid fa-xmark"></i>
                 </button>
               </div>
@@ -77,7 +88,8 @@
                   placeholder="Search products..."
                   data-i18n-placeholder="searchPlaceholder"
                 />
-                <button>
+
+                <button aria-label="Search" data-i18n-aria="search">
                   <i class="fa-solid fa-magnifying-glass"></i>
                 </button>
               </div>
@@ -87,32 +99,7 @@
                   SEARCH RESULT
                 </h3>
 
-                <div class="search-result">
-                  <!-- <a href="product.html" class="search-product">
-                    <div class="search-product-image">
-                      <img
-                        src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80"
-                        alt="3D Printed Desk Organizer"
-                      />
-
-                      <span class="product-statue">Sale</span>
-                    </div>
-
-                    <div class="search-product-info">
-                      <h3>3D Printed Desk Organizer</h3>
-
-                      <div class="product-price">
-                        <span class="old-price">LE 450.00</span>
-                        <span class="new-price">LE 350.00</span>
-                      </div>
-
-                      <button class="add-to-cart">
-                        <i class="fa-solid fa-cart-shopping"></i>
-                        Add to cart
-                      </button>
-                    </div>
-                  </a> -->
-                </div>
+                <div class="search-result"></div>
               </div>
             </div>
           </div>
@@ -132,10 +119,16 @@
               <div class="panel-header">
                 <h2 data-i18n="wishlist">Wishlist</h2>
 
-                <button class="close-panel" id="close-love">
+                <button
+                  class="close-panel"
+                  id="close-love"
+                  aria-label="Close Wishlist"
+                  data-i18n-aria="closeWishlist"
+                >
                   <i class="fa-solid fa-xmark"></i>
                 </button>
               </div>
+
               <div class="wishlist-products" id="wishlist-products"></div>
 
               <a
@@ -148,19 +141,27 @@
             </div>
           </div>
 
-          <!-- cart -->
+          <!-- Cart -->
           <div class="header-action">
-            <button id="cart-btn" aria-label="cart" data-i18n-aria="yourCart">
+            <button
+              id="cart-btn"
+              aria-label="Your Cart"
+              data-i18n-aria="yourCart"
+            >
               <i class="fa-solid fa-cart-shopping"></i>
-
               <span id="cart-count">0</span>
             </button>
 
             <div class="side-box cart-box" id="cart-box">
               <div class="panel-header">
-                <h2 data-i18n="yourCart">Your cart</h2>
+                <h2 data-i18n="yourCart">Your Cart</h2>
 
-                <button class="close-panel" id="close-cart">
+                <button
+                  class="close-panel"
+                  id="close-cart"
+                  aria-label="Close Cart"
+                  data-i18n-aria="closeCart"
+                >
                   <i class="fa-solid fa-xmark"></i>
                 </button>
               </div>
@@ -189,6 +190,8 @@
               </div>
             </div>
           </div>
+
+          <!-- Mobile Menu -->
           <div class="header-action">
             <button
               id="burger-btn"
@@ -209,22 +212,22 @@
     </header>
     <!-- end header -->
 
-    <!-- Contact Hero -->
     <main>
+      <!-- Contact Hero -->
       <section class="contact-hero">
         <div class="container">
           <div class="contact-hero-content">
             <span class="section-tag">
               <i class="fa-solid fa-message"></i>
-              GET IN TOUCH
+              <span data-i18n="contactHeroTag">GET IN TOUCH</span>
             </span>
 
-            <h1>
+            <h1 data-i18n-html="contactHeroTitle">
               Let's Turn Your
               <span>Idea Into Reality.</span>
             </h1>
 
-            <p>
+            <p data-i18n="contactHeroDescription">
               Have a question, custom idea, or need help with an order? Send us
               a message and let's create something amazing together.
             </p>
@@ -243,14 +246,16 @@
         <div class="container">
           <!-- Contact Info -->
           <div class="contact-info">
-            <span class="section-label">CONTACT PRINTLY</span>
+            <span class="section-label" data-i18n="contactPrintly">
+              CONTACT HETTA
+            </span>
 
-            <h2>
+            <h2 data-i18n-html="contactHelpTitle">
               We're here to
               <span>help.</span>
             </h2>
 
-            <p class="contact-description">
+            <p class="contact-description" data-i18n="contactDescription">
               Whether you're looking for a custom 3D printed product, have a
               question about your order, or simply want to say hello, we'd love
               to hear from you.
@@ -263,8 +268,10 @@
                 </div>
 
                 <div>
-                  <span>Email</span>
-                  <a href="mailto:hello@printly.com"> hello@printly.com </a>
+                  <span data-i18n="emailLabel">Email</span>
+                  <a href="mailto:hettaprinter@gmail.com">
+                    hettaprinter@gmail.com
+                  </a>
                 </div>
               </div>
 
@@ -274,8 +281,8 @@
                 </div>
 
                 <div>
-                  <span>Phone</span>
-                  <a href="tel:+201000000000"> +20 100 000 0000 </a>
+                  <span data-i18n="phoneLabel">Phone</span>
+                  <a href="tel:+201000000000"> +20 10 44582153 </a>
                 </div>
               </div>
 
@@ -285,31 +292,29 @@
                 </div>
 
                 <div>
-                  <span>Location</span>
-                  <p>Cairo, Egypt</p>
+                  <span data-i18n="locationLabel">Location</span>
+                  <p data-i18n="contactLocation">Cairo, Egypt</p>
                 </div>
               </div>
             </div>
 
             <!-- Social -->
             <div class="contact-social">
-              <span>FOLLOW US</span>
+              <span data-i18n="followUs">FOLLOW US</span>
 
               <div class="social-links">
-                <a href="#">
+                <a
+                  href="https://www.instagram.com/hetta.printer?fbclid=IwY2xjawV6uRhleHRuA2FlbQIxMABwZG9mBWJyaWQRMWdzbm9ueDFSOEZUZTBxNHJzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfgZZT7dIflUlA5bD9kUD8n3TRhAoWsR_dP5nCbeLv8fInIKHVr_b8q9XfXFg_aem_686GATuyRwvtdD4KEC1RkQ"
+                  aria-label="Instagram"
+                >
                   <i class="fa-brands fa-instagram"></i>
                 </a>
 
-                <a href="#">
+                <a
+                  href="https://www.facebook.com/hetta.printer"
+                  aria-label="Facebook"
+                >
                   <i class="fa-brands fa-facebook-f"></i>
-                </a>
-
-                <a href="#">
-                  <i class="fa-brands fa-tiktok"></i>
-                </a>
-
-                <a href="#">
-                  <i class="fa-brands fa-x-twitter"></i>
                 </a>
               </div>
             </div>
@@ -318,9 +323,9 @@
           <!-- Contact Form -->
           <div class="contact-form-wrapper">
             <div class="form-header">
-              <span>START A CONVERSATION</span>
+              <span data-i18n="startConversation"> START A CONVERSATION </span>
 
-              <h3>
+              <h3 data-i18n-html="contactFormTitle">
                 Tell us what you're
                 <strong>thinking.</strong>
               </h3>
@@ -329,58 +334,82 @@
             <form class="contact-form">
               <div class="form-row">
                 <div class="form-group">
-                  <label for="name">Your Name</label>
+                  <label for="name" data-i18n="yourName"> Your Name </label>
 
                   <input
                     type="text"
                     id="name"
                     placeholder="John Doe"
+                    data-i18n-placeholder="namePlaceholder"
                     required
                   />
                 </div>
 
                 <div class="form-group">
-                  <label for="email">Email Address</label>
+                  <label for="email" data-i18n="emailAddress">
+                    Email Address
+                  </label>
 
                   <input
                     type="email"
                     id="email"
                     placeholder="john@example.com"
+                    data-i18n-placeholder="emailPlaceholder"
                     required
                   />
                 </div>
               </div>
 
               <div class="form-group">
-                <label for="subject">Subject</label>
+                <label for="subject" data-i18n="subject"> Subject </label>
 
                 <select id="subject">
-                  <option value="" selected disabled>
+                  <option
+                    value=""
+                    selected
+                    disabled
+                    data-i18n="subjectPlaceholder"
+                  >
                     What can we help you with?
                   </option>
 
-                  <option>Order Support</option>
-                  <option>Custom 3D Printing</option>
-                  <option>Product Question</option>
-                  <option>Partnership</option>
-                  <option>Other</option>
+                  <option value="Order Support" data-i18n="orderSupport">
+                    Order Support
+                  </option>
+
+                  <option
+                    value="Custom 3D Printing"
+                    data-i18n="custom3DPrinting"
+                  >
+                    Custom 3D Printing
+                  </option>
+
+                  <option value="Product Question" data-i18n="productQuestion">
+                    Product Question
+                  </option>
+
+                  <option value="Partnership" data-i18n="partnership">
+                    Partnership
+                  </option>
+
+                  <option value="Other" data-i18n="other">Other</option>
                 </select>
               </div>
 
               <div class="form-group">
-                <label for="message">Message</label>
+                <label for="message" data-i18n="message"> Message </label>
 
                 <textarea
                   id="message"
                   rows="6"
                   placeholder="Tell us a little about your idea..."
+                  data-i18n-placeholder="messagePlaceholder"
                   required
                 ></textarea>
               </div>
 
               <button type="submit" class="send-btn">
-                <span>Send Message</span>
-
+                <span data-i18n="sendMessage">Send Message</span>
                 <i class="fa-solid fa-arrow-right"></i>
               </button>
             </form>
@@ -391,22 +420,22 @@
       <!-- Bottom CTA -->
       <section class="contact-cta">
         <div>
-          <span>HAVE A CUSTOM IDEA?</span>
+          <span data-i18n="customIdea">HAVE A CUSTOM IDEA?</span>
 
-          <h2>
+          <h2 data-i18n-html="contactCtaTitle">
             Don't just imagine it.
             <strong>Print it.</strong>
           </h2>
         </div>
 
         <a href="products.html" class="cta-btn">
-          Explore Products
+          <span data-i18n="exploreProducts">Explore Products</span>
           <i class="fa-solid fa-arrow-right"></i>
         </a>
       </section>
     </main>
 
-    <!-- start footer  -->
+    <!-- start footer -->
     <footer class="footer">
       <div class="footer-container">
         <!-- Brand -->
@@ -423,6 +452,7 @@
               href="https://www.facebook.com/hetta.printer"
               aria-label="Facebook"
               target="_blank"
+              rel="noopener noreferrer"
             >
               <i class="fa-brands fa-facebook-f"></i>
             </a>
@@ -431,6 +461,7 @@
               href="https://www.instagram.com/hetta.printer?fbclid=IwY2xjawV6uRhleHRuA2FlbQIxMABwZG9mBWJyaWQRMWdzbm9ueDFSOEZUZTBxNHJzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfgZZT7dIflUlA5bD9kUD8n3TRhAoWsR_dP5nCbeLv8fInIKHVr_b8q9XfXFg_aem_686GATuyRwvtdD4KEC1RkQ"
               aria-label="Instagram"
               target="_blank"
+              rel="noopener noreferrer"
             >
               <i class="fa-brands fa-instagram"></i>
             </a>
@@ -468,7 +499,7 @@
             <span data-i18n="egypt">Egypt</span>
           </p>
 
-          <a href="tel:+20 10 44582153">
+          <a href="tel:+201044582153">
             <i class="fa-solid fa-phone"></i>
             <p>+20 10 44582153</p>
           </a>
@@ -481,13 +512,15 @@
       </div>
 
       <div class="footer-bottom">
-        <p data-i18n="copyright">© 2026 Printly. All rights reserved.</p>
+        <p data-i18n="copyright">© 2026 Hetta. All rights reserved.</p>
       </div>
     </footer>
-    <!-- end footer  -->
+    <!-- end footer -->
+
     <script src="js/panals.js"></script>
     <script src="js/cart.js"></script>
     <script src="js/wishlist.js"></script>
+    <script src="js/language.js"></script>
     <script type="module" src="js/search.js"></script>
   </body>
 </html>

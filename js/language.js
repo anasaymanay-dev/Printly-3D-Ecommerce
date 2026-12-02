@@ -113,6 +113,125 @@ const translations = {
     orderSummary: "Order Summary",
     placeOrder: "Place Order",
     checkoutSecure: "Your information is safe with us.",
+
+    // About Page
+    aboutLabel: "ABOUT HETTA",
+
+    aboutHeroTitle: "We Turn <span>Ideas</span> Into Reality.",
+    aboutHeroDescription:
+      "Hetta is a 3D printing store created to make unique, practical, and creative products accessible to everyone.",
+
+    ourStory: "OUR STORY",
+    storyTitle: "More Than Just <span>3D Printing.</span>",
+    storyDescription1:
+      "We believe that great products start with great ideas. Hetta was created to bring those ideas to life through modern 3D printing technology.",
+    storyDescription2:
+      "From useful desk accessories to creative decorations, we focus on creating products that combine functionality, simplicity, and personality.",
+
+    storyPoint1: "Creative & unique products",
+    storyPoint2: "Quality-focused printing",
+    storyPoint3: "Designed for everyday life",
+
+    // Stats
+    statProducts: "Products",
+    statCategories: "Categories",
+    statCreative: "Creative",
+    statIdeas: "Ideas",
+
+    // Why Hetta
+    whyLabel: "WHY HETTA?",
+    whyTitle: "Why Choose <span>Hetta?</span>",
+    whyDescription:
+      "We keep things simple: useful products, thoughtful designs, and a better shopping experience.",
+
+    uniqueDesigns: "Unique Designs",
+    uniqueDesignsDescription:
+      "Discover products designed to stand out from ordinary mass-produced items.",
+
+    printed3D: "3D Printed",
+    printed3DDescription:
+      "Modern 3D printing allows us to create detailed and practical products with flexibility.",
+
+    qualityFirst: "Quality First",
+    qualityFirstDescription:
+      "Every product is selected with attention to its design, functionality, and overall quality.",
+
+    easyShopping: "Easy Shopping",
+    easyShoppingDescription:
+      "Browse products, save your favorites, and manage your cart with a simple shopping experience.",
+
+    // How It Works
+    howItWorks: "HOW IT WORKS",
+    howTitle: "From Idea To <span>Product.</span>",
+
+    step1Title: "Choose Your Idea",
+    step1Description:
+      "Find something that matches your needs, style, or space.",
+
+    step2Title: "We Print It",
+    step2Description:
+      "Your selected design becomes a real physical product through 3D printing.",
+
+    step3Title: "Enjoy Your Product",
+    step3Description:
+      "Your product is ready to become part of your everyday life.",
+
+    // CTA
+    ctaLabel: "READY TO EXPLORE?",
+    ctaTitle: "Find Something <span>Made For You.</span>",
+    ctaDescription:
+      "Explore our collection of creative and practical 3D printed products.",
+
+    creativeIdeas: "Creative Ideas",
+    printing: "Printing",
+
+    addToCart: "Add to Cart",
+    addToWishlist: "Add to Wishlist",
+
+    contactPageTitle: "Contact | Hetta",
+
+    contactHeroTag: "GET IN TOUCH",
+    contactHeroTitle: "Let's Turn Your <span>Idea Into Reality.</span>",
+    contactHeroDescription:
+      "Have a question, custom idea, or need help with an order? Send us a message and let's create something amazing together.",
+
+    contactPrintly: "CONTACT HETTA",
+    contactHelpTitle: "We're here to <span>help.</span>",
+    contactDescription:
+      "Whether you're looking for a custom 3D printed product, have a question about your order, or simply want to say hello, we'd love to hear from you.",
+
+    emailLabel: "Email",
+    phoneLabel: "Phone",
+    locationLabel: "Location",
+    contactLocation: "Cairo, Egypt",
+    followUs: "FOLLOW US",
+
+    startConversation: "START A CONVERSATION",
+    contactFormTitle: "Tell us what you're <strong>thinking.</strong>",
+
+    yourName: "Your Name",
+    namePlaceholder: "John Doe",
+    emailAddress: "Email Address",
+    emailPlaceholder: "john@example.com",
+
+    subject: "Subject",
+    subjectPlaceholder: "What can we help you with?",
+    orderSupport: "Order Support",
+    custom3DPrinting: "Custom 3D Printing",
+    productQuestion: "Product Question",
+    partnership: "Partnership",
+    other: "Other",
+
+    message: "Message",
+    messagePlaceholder: "Tell us a little about your idea...",
+    sendMessage: "Send Message",
+
+    customIdea: "HAVE A CUSTOM IDEA?",
+    contactCtaTitle: "Don't just imagine it. <strong>Print it.</strong>",
+
+    closeSearch: "Close Search",
+    closeWishlist: "Close Wishlist",
+    closeCart: "Close Cart",
   },
 
   ar: {
@@ -228,11 +347,128 @@ const translations = {
     orderSummary: "ملخص الطلب",
     placeOrder: "تأكيد الطلب",
     checkoutSecure: "بياناتك في أمان معنا.",
+
+    // About Page
+    aboutLabel: "عن حِتَّة",
+
+    aboutHeroTitle: "نحوّل <span>أفكارك</span> إلى واقع.",
+    aboutHeroDescription:
+      "حِتَّة متجر متخصص في الطباعة ثلاثية الأبعاد، بنقدم منتجات مميزة وعملية ومبتكرة تناسب احتياجاتك.",
+
+    ourStory: "قصتنا",
+    storyTitle: "أكثر من مجرد <span>طباعة ثلاثية الأبعاد.</span>",
+    storyDescription1:
+      "نؤمن أن المنتجات المميزة تبدأ بأفكار مميزة. ومن هنا جاءت حِتَّة لتحويل هذه الأفكار إلى واقع باستخدام أحدث تقنيات الطباعة ثلاثية الأبعاد.",
+    storyDescription2:
+      "من إكسسوارات المكتب العملية إلى ديكورات المنزل المبتكرة، بنهتم بتقديم منتجات تجمع بين العملية والبساطة والتصميم المميز.",
+
+    storyPoint1: "منتجات مبتكرة وفريدة",
+    storyPoint2: "اهتمام بجودة الطباعة",
+    storyPoint3: "تصميمات تناسب حياتك اليومية",
+
+    // Stats
+    statProducts: "منتج",
+    statCategories: "قسم",
+    statCreative: "إبداع",
+    statIdeas: "أفكار",
+
+    // Why Hetta
+    whyLabel: "ليه حِتَّة؟",
+    whyTitle: "ليه تختار <span>حِتَّة؟</span>",
+    whyDescription:
+      "بنركز على تقديم منتجات عملية وتصميمات مميزة وتجربة تسوق سهلة ومريحة.",
+
+    uniqueDesigns: "تصميمات فريدة",
+    uniqueDesignsDescription:
+      "اكتشف منتجات بتصميمات مختلفة ومميزة بعيدًا عن المنتجات التقليدية.",
+
+    printed3D: "طباعة ثلاثية الأبعاد",
+    printed3DDescription:
+      "بتساعدنا تقنية الطباعة ثلاثية الأبعاد على إنشاء منتجات عملية بتفاصيل دقيقة وتصميمات متنوعة.",
+
+    qualityFirst: "الجودة أولًا",
+    qualityFirstDescription:
+      "بنختار منتجاتنا بعناية مع الاهتمام بالتصميم والوظيفة والجودة بشكل عام.",
+
+    easyShopping: "تسوق بسهولة",
+    easyShoppingDescription:
+      "تصفح المنتجات واحفظ المفضلة عندك وتحكم في سلة التسوق من خلال تجربة بسيطة وسهلة.",
+
+    // How It Works
+    howItWorks: "إزاي بنشتغل؟",
+    howTitle: "من الفكرة إلى <span>المنتج.</span>",
+
+    step1Title: "اختار فكرتك",
+    step1Description:
+      "اختار المنتج اللي يناسب احتياجاتك وذوقك والمساحة الخاصة بيك.",
+
+    step2Title: "بنطبعه ليك",
+    step2Description:
+      "بنحوّل التصميم اللي اخترته إلى منتج حقيقي باستخدام تقنية الطباعة ثلاثية الأبعاد.",
+
+    step3Title: "استمتع بمنتجك",
+    step3Description: "منتجك بقى جاهز عشان يكون جزء من استخدامك اليومي.",
+
+    // CTA
+    ctaLabel: "جاهز تكتشف منتجاتنا؟",
+    ctaTitle: "اكتشف منتج <span>متصمم ليك.</span>",
+    ctaDescription:
+      "اكتشف مجموعتنا من المنتجات المبتكرة والعملية المطبوعة بتقنية ثلاثية الأبعاد.",
+
+    creativeIdeas: "أفكار إبداعية",
+    printing: "الطباعة",
+    addToCart: "أضف إلى السلة",
+    addToWishlist: "أضف إلى المفضلة",
+
+    contactPageTitle: "تواصل معنا | حِتَّة",
+
+    contactHeroTag: "تواصل معنا",
+    contactHeroTitle: "خلينا نحول <span>فكرتك لحقيقة.</span>",
+    contactHeroDescription:
+      "عندك سؤال، فكرة لمنتج مخصص، أو محتاج مساعدة في طلبك؟ ابعتلنا رسالة وخلينا نعمل حاجة مميزة مع بعض.",
+
+    contactPrintly: "تواصل مع حِتَّة",
+    contactHelpTitle: "إحنا هنا <span>عشان نساعدك.</span>",
+    contactDescription:
+      "سواء بتدور على منتج مطبوع بتقنية 3D بتصميم خاص، أو عندك سؤال عن طلبك، أو حتى حابب تسلم علينا، يسعدنا نسمع منك.",
+
+    emailLabel: "البريد الإلكتروني",
+    phoneLabel: "رقم الهاتف",
+    locationLabel: "الموقع",
+    contactLocation: "القاهرة، مصر",
+    followUs: "تابعنا",
+
+    startConversation: "ابدأ محادثة",
+    contactFormTitle: "قولنا إيه اللي <strong>في بالك.</strong>",
+
+    yourName: "اسمك",
+    namePlaceholder: "اكتب اسمك",
+    emailAddress: "البريد الإلكتروني",
+    emailPlaceholder: "example@email.com",
+
+    subject: "الموضوع",
+    subjectPlaceholder: "نقدر نساعدك في إيه؟",
+    orderSupport: "مساعدة بخصوص الطلب",
+    custom3DPrinting: "طباعة ثلاثية الأبعاد مخصصة",
+    productQuestion: "استفسار عن منتج",
+    partnership: "شراكة",
+    other: "أخرى",
+
+    message: "رسالتك",
+    messagePlaceholder: "احكيلنا شوية عن فكرتك...",
+    sendMessage: "إرسال الرسالة",
+
+    customIdea: "عندك فكرة مخصصة؟",
+    contactCtaTitle: "متكتفيش بتخيلها. <strong>اطبعها.</strong>",
+
+    closeSearch: "إغلاق البحث",
+    closeWishlist: "إغلاق المفضلة",
+    closeCart: "إغلاق السلة",
   },
 };
 
 // Get saved language
-let currentLanguage = localStorage.getItem("language") || "en";
+let currentLanguage = localStorage.getItem("language") || "ar";
 
 // Apply translations
 function applyTranslations() {

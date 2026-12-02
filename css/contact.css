@@ -60,6 +60,10 @@
   height: 300px;
 }
 
+html[dir="rtl"] .hero-decoration {
+  right: 75%;
+}
+
 .cube {
   position: absolute;
   border: 1px solid rgba(102, 187, 106, 0.35);

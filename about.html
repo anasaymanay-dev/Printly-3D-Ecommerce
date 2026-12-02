@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/png" href="./assets/icon.png" />
+
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
@@ -11,12 +12,15 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
+
     <link rel="stylesheet" href="css/index.css" />
     <link rel="stylesheet" href="css/style.css" />
-    <title>Printly</title>
+
+    <title>Hetta | About Us</title>
   </head>
+
   <body>
-    <!-- start header -->
+    <!-- Start Header -->
     <header>
       <div class="container">
         <a href="index.html" class="logo">
@@ -25,7 +29,8 @@
 
         <nav id="main-nav">
           <div class="mobile-nav-header">
-            <h2>Heta</h2>
+            <h2 data-i18n="logo">Hetta</h2>
+
             <button
               id="close-nav"
               aria-label="Close Menu"
@@ -39,14 +44,22 @@
             <li>
               <a href="index.html" data-i18n="home">Home</a>
             </li>
-            <li><a href="products.html" data-i18n="shop">Shop</a></li>
+
             <li>
-              <a href="categories.html" data-i18n="categories">Categories</a>
+              <a href="products.html" data-i18n="shop">Shop</a>
             </li>
+
             <li>
-              <a href="about.html" class="active" data-i18n="about">About</a>
+              <a href="categories.html" data-i18n="categories"> Categories </a>
             </li>
-            <li><a href="contact.html" data-i18n="contact">Contact</a></li>
+
+            <li>
+              <a href="about.html" class="active" data-i18n="about"> About </a>
+            </li>
+
+            <li>
+              <a href="contact.html" data-i18n="contact">Contact</a>
+            </li>
           </ul>
         </nav>
 
@@ -74,6 +87,7 @@
                   placeholder="Search products..."
                   data-i18n-placeholder="searchPlaceholder"
                 />
+
                 <button>
                   <i class="fa-solid fa-magnifying-glass"></i>
                 </button>
@@ -84,32 +98,7 @@
                   SEARCH RESULT
                 </h3>
 
-                <div class="search-result">
-                  <!-- <a href="product.html" class="search-product">
-                    <div class="search-product-image">
-                      <img
-                        src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80"
-                        alt="3D Printed Desk Organizer"
-                      />
-
-                      <span class="product-statue">Sale</span>
-                    </div>
-
-                    <div class="search-product-info">
-                      <h3>3D Printed Desk Organizer</h3>
-
-                      <div class="product-price">
-                        <span class="old-price">LE 450.00</span>
-                        <span class="new-price">LE 350.00</span>
-                      </div>
-
-                      <button class="add-to-cart">
-                        <i class="fa-solid fa-cart-shopping"></i>
-                        Add to cart
-                      </button>
-                    </div>
-                  </a> -->
-                </div>
+                <div class="search-result"></div>
               </div>
             </div>
           </div>
@@ -133,6 +122,7 @@
                   <i class="fa-solid fa-xmark"></i>
                 </button>
               </div>
+
               <div class="wishlist-products" id="wishlist-products"></div>
 
               <a
@@ -145,17 +135,16 @@
             </div>
           </div>
 
-          <!-- cart -->
+          <!-- Cart -->
           <div class="header-action">
-            <button id="cart-btn" aria-label="cart" data-i18n-aria="yourCart">
+            <button id="cart-btn" aria-label="Cart" data-i18n-aria="yourCart">
               <i class="fa-solid fa-cart-shopping"></i>
-
               <span id="cart-count">0</span>
             </button>
 
             <div class="side-box cart-box" id="cart-box">
               <div class="panel-header">
-                <h2 data-i18n="yourCart">Your cart</h2>
+                <h2 data-i18n="yourCart">Your Cart</h2>
 
                 <button class="close-panel" id="close-cart">
                   <i class="fa-solid fa-xmark"></i>
@@ -181,11 +170,13 @@
                 </div>
 
                 <a href="checkout.html" class="checkout-btn">
-                  <span data-i18n="checkout">Proceed to Checkout</span>
+                  <span data-i18n="checkout"> Proceed to Checkout </span>
                 </a>
               </div>
             </div>
           </div>
+
+          <!-- Mobile Menu -->
           <div class="header-action">
             <button
               id="burger-btn"
@@ -204,27 +195,27 @@
         </div>
       </div>
     </header>
-    <!-- end header -->
+    <!-- End Header -->
 
     <main>
       <!-- About Hero -->
       <section class="about-hero">
         <div class="about-hero-content">
-          <span class="section-tag">ABOUT PRINTLY</span>
+          <span class="section-tag" data-i18n="aboutLabel"> ABOUT HETTA </span>
 
-          <h1>
+          <h1 data-i18n-html="aboutHeroTitle">
             We Turn
             <span>Ideas</span>
             Into Reality.
           </h1>
 
-          <p>
-            Printly is a 3D printing store created to make unique, practical,
-            and creative products accessible to everyone.
+          <p data-i18n="aboutHeroDescription">
+            Hetta is a 3D printing store created to make unique, practical, and
+            creative products accessible to everyone.
           </p>
 
           <a href="products.html" class="about-btn">
-            Explore Products
+            <span data-i18n="exploreProducts"> Explore Products </span>
             <i class="fa-solid fa-arrow-right"></i>
           </a>
         </div>
@@ -234,12 +225,12 @@
 
           <div class="hero-card card-one">
             <i class="fa-solid fa-cube"></i>
-            <span>3D Printed</span>
+            <span data-i18n="printed3D">3D Printed</span>
           </div>
 
           <div class="hero-card card-two">
             <i class="fa-solid fa-lightbulb"></i>
-            <span>Creative Ideas</span>
+            <span data-i18n="creativeIdeas">Creative Ideas</span>
           </div>
 
           <div class="hero-main-icon">
@@ -257,25 +248,25 @@
 
           <div class="story-badge">
             <strong>3D</strong>
-            <span>Printing</span>
+            <span data-i18n="printing">Printing</span>
           </div>
         </div>
 
         <div class="story-content">
-          <span class="section-tag">OUR STORY</span>
+          <span class="section-tag" data-i18n="ourStory"> OUR STORY </span>
 
-          <h2>
+          <h2 data-i18n-html="storyTitle">
             More Than Just
             <span>3D Printing.</span>
           </h2>
 
-          <p>
-            We believe that great products start with great ideas. Printly was
+          <p data-i18n="storyDescription1">
+            We believe that great products start with great ideas. Hetta was
             created to bring those ideas to life through modern 3D printing
             technology.
           </p>
 
-          <p>
+          <p data-i18n="storyDescription2">
             From useful desk accessories to creative decorations, we focus on
             creating products that combine functionality, simplicity, and
             personality.
@@ -284,17 +275,17 @@
           <div class="story-points">
             <div>
               <i class="fa-solid fa-check"></i>
-              <span>Creative & unique products</span>
+              <span data-i18n="storyPoint1"> Creative & unique products </span>
             </div>
 
             <div>
               <i class="fa-solid fa-check"></i>
-              <span>Quality-focused printing</span>
+              <span data-i18n="storyPoint2"> Quality-focused printing </span>
             </div>
 
             <div>
               <i class="fa-solid fa-check"></i>
-              <span>Designed for everyday life</span>
+              <span data-i18n="storyPoint3"> Designed for everyday life </span>
             </div>
           </div>
         </div>
@@ -305,39 +296,39 @@
         <div class="stat-item">
           <i class="fa-solid fa-cube"></i>
           <strong>50+</strong>
-          <span>Products</span>
+          <span data-i18n="statProducts">Products</span>
         </div>
 
         <div class="stat-item">
           <i class="fa-solid fa-layer-group"></i>
           <strong>10+</strong>
-          <span>Categories</span>
+          <span data-i18n="statCategories">Categories</span>
         </div>
 
         <div class="stat-item">
           <i class="fa-solid fa-palette"></i>
           <strong>100%</strong>
-          <span>Creative</span>
+          <span data-i18n="statCreative">Creative</span>
         </div>
 
         <div class="stat-item">
           <i class="fa-solid fa-heart"></i>
           <strong>∞</strong>
-          <span>Ideas</span>
+          <span data-i18n="statIdeas">Ideas</span>
         </div>
       </section>
 
-      <!-- Why Printly -->
+      <!-- Why Hetta -->
       <section class="why-printly">
         <div class="section-heading">
-          <span class="section-tag">WHY PRINTLY?</span>
+          <span class="section-tag" data-i18n="whyLabel"> WHY HETTA? </span>
 
-          <h2>
+          <h2 data-i18n-html="whyTitle">
             Why Choose
-            <span>Printly?</span>
+            <span>Hetta?</span>
           </h2>
 
-          <p>
+          <p data-i18n="whyDescription">
             We keep things simple: useful products, thoughtful designs, and a
             better shopping experience.
           </p>
@@ -349,9 +340,9 @@
               <i class="fa-solid fa-cubes"></i>
             </div>
 
-            <h3>Unique Designs</h3>
+            <h3 data-i18n="uniqueDesigns">Unique Designs</h3>
 
-            <p>
+            <p data-i18n="uniqueDesignsDescription">
               Discover products designed to stand out from ordinary
               mass-produced items.
             </p>
@@ -362,9 +353,9 @@
               <i class="fa-solid fa-print"></i>
             </div>
 
-            <h3>3D Printed</h3>
+            <h3 data-i18n="printed3D">3D Printed</h3>
 
-            <p>
+            <p data-i18n="printed3DDescription">
               Modern 3D printing allows us to create detailed and practical
               products with flexibility.
             </p>
@@ -375,9 +366,9 @@
               <i class="fa-solid fa-star"></i>
             </div>
 
-            <h3>Quality First</h3>
+            <h3 data-i18n="qualityFirst">Quality First</h3>
 
-            <p>
+            <p data-i18n="qualityFirstDescription">
               Every product is selected with attention to its design,
               functionality, and overall quality.
             </p>
@@ -388,9 +379,9 @@
               <i class="fa-solid fa-truck-fast"></i>
             </div>
 
-            <h3>Easy Shopping</h3>
+            <h3 data-i18n="easyShopping">Easy Shopping</h3>
 
-            <p>
+            <p data-i18n="easyShoppingDescription">
               Browse products, save your favorites, and manage your cart with a
               simple shopping experience.
             </p>
@@ -401,9 +392,9 @@
       <!-- How It Works -->
       <section class="how-section">
         <div class="section-heading">
-          <span class="section-tag">HOW IT WORKS</span>
+          <span class="section-tag" data-i18n="howItWorks"> HOW IT WORKS </span>
 
-          <h2>
+          <h2 data-i18n-html="howTitle">
             From Idea To
             <span>Product.</span>
           </h2>
@@ -415,9 +406,11 @@
 
             <i class="fa-solid fa-lightbulb"></i>
 
-            <h3>Choose Your Idea</h3>
+            <h3 data-i18n="step1Title">Choose Your Idea</h3>
 
-            <p>Find something that matches your needs, style, or space.</p>
+            <p data-i18n="step1Description">
+              Find something that matches your needs, style, or space.
+            </p>
           </div>
 
           <div class="step-line"></div>
@@ -427,9 +420,9 @@
 
             <i class="fa-solid fa-cube"></i>
 
-            <h3>We Print It</h3>
+            <h3 data-i18n="step2Title">We Print It</h3>
 
-            <p>
+            <p data-i18n="step2Description">
               Your selected design becomes a real physical product through 3D
               printing.
             </p>
@@ -442,9 +435,11 @@
 
             <i class="fa-solid fa-box-open"></i>
 
-            <h3>Enjoy Your Product</h3>
+            <h3 data-i18n="step3Title">Enjoy Your Product</h3>
 
-            <p>Your product is ready to become part of your everyday life.</p>
+            <p data-i18n="step3Description">
+              Your product is ready to become part of your everyday life.
+            </p>
           </div>
         </div>
       </section>
@@ -452,27 +447,29 @@
       <!-- CTA -->
       <section class="about-cta">
         <div>
-          <span class="section-tag">READY TO EXPLORE?</span>
+          <span class="section-tag" data-i18n="ctaLabel">
+            READY TO EXPLORE?
+          </span>
 
-          <h2>
+          <h2 data-i18n-html="ctaTitle">
             Find Something
             <span>Made For You.</span>
           </h2>
 
-          <p>
+          <p data-i18n="ctaDescription">
             Explore our collection of creative and practical 3D printed
             products.
           </p>
         </div>
 
         <a href="products.html" class="about-btn light-btn">
-          Shop Now
+          <span data-i18n="shopNow">Shop Now</span>
           <i class="fa-solid fa-arrow-right"></i>
         </a>
       </section>
     </main>
 
-    <!-- start footer  -->
+    <!-- Start Footer -->
     <footer class="footer">
       <div class="footer-container">
         <!-- Brand -->
@@ -489,14 +486,16 @@
               href="https://www.facebook.com/hetta.printer"
               aria-label="Facebook"
               target="_blank"
+              rel="noopener noreferrer"
             >
               <i class="fa-brands fa-facebook-f"></i>
             </a>
 
             <a
-              href="https://www.instagram.com/hetta.printer?fbclid=IwY2xjawV6uRhleHRuA2FlbQIxMABwZG9mBWJyaWQRMWdzbm9ueDFSOEZUZTBxNHJzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfgZZT7dIflUlA5bD9kUD8n3TRhAoWsR_dP5nCbeLv8fInIKHVr_b8q9XfXFg_aem_686GATuyRwvtdD4KEC1RkQ"
+              href="https://www.instagram.com/hetta.printer"
               aria-label="Instagram"
               target="_blank"
+              rel="noopener noreferrer"
             >
               <i class="fa-brands fa-instagram"></i>
             </a>
@@ -509,7 +508,7 @@
 
           <a href="index.html" data-i18n="home">Home</a>
           <a href="products.html" data-i18n="shop">Shop</a>
-          <a href="categories.html" data-i18n="categories">Categories</a>
+          <a href="categories.html" data-i18n="categories"> Categories </a>
           <a href="about.html" data-i18n="aboutUs">About Us</a>
           <a href="contact.html" data-i18n="contact">Contact</a>
         </div>
@@ -518,7 +517,8 @@
         <div class="footer-column">
           <h3 data-i18n="categories">Categories</h3>
 
-          <a href="#" data-i18n="deskAccessories">Desk Accessories</a>
+          <a href="#" data-i18n="deskAccessories"> Desk Accessories </a>
+
           <a href="#" data-i18n="homeDecor">Home Decor</a>
           <a href="#" data-i18n="gaming">Gaming</a>
           <a href="#" data-i18n="kitchen">Kitchen</a>
@@ -534,7 +534,7 @@
             <span data-i18n="egypt">Egypt</span>
           </p>
 
-          <a href="tel:+20 10 44582153">
+          <a href="tel:+201044582153">
             <i class="fa-solid fa-phone"></i>
             <p>+20 10 44582153</p>
           </a>
@@ -547,13 +547,15 @@
       </div>
 
       <div class="footer-bottom">
-        <p data-i18n="copyright">© 2026 Printly. All rights reserved.</p>
+        <p data-i18n="copyright">© 2026 Hetta. All rights reserved.</p>
       </div>
     </footer>
-    <!-- end footer  -->
+    <!-- End Footer -->
+
     <script src="js/panals.js"></script>
     <script src="js/cart.js"></script>
     <script src="js/wishlist.js"></script>
+    <script src="js/language.js"></script>
     <script type="module" src="js/search.js"></script>
   </body>
 </html>
