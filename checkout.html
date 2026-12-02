@@ -4,6 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/png" href="./assets/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
@@ -13,7 +19,7 @@
     />
     <link rel="stylesheet" href="css/index.css" />
     <link rel="stylesheet" href="css/style.css" />
-    <title>Printly</title>
+    <title>Hetta</title>
   </head>
   <body>
     <!-- start header -->
@@ -203,9 +209,185 @@
       </div>
     </header>
     <!-- end header -->
+
+    <main class="checkout-page">
+      <div class="container">
+        <!-- Breadcrumb -->
+        <nav class="checkout-breadcrumb">
+          <a href="index.html" data-i18n="home">Home</a>
+          <i class="fa-solid fa-chevron-right"></i>
+          <span data-i18n="checkoutPage">Checkout</span>
+        </nav>
+
+        <!-- Page Heading -->
+        <div class="checkout-heading">
+          <span data-i18n="checkoutLabel">COMPLETE YOUR ORDER</span>
+          <h1 data-i18n="checkoutTitle">Checkout</h1>
+          <p data-i18n="checkoutDescription">
+            You're one step away from getting your favorite products.
+          </p>
+        </div>
+
+        <div class="checkout-layout">
+          <!-- Customer Information -->
+          <form id="checkout-form" class="checkout-form">
+            <div class="checkout-card">
+              <div class="checkout-card-heading">
+                <div class="checkout-icon">
+                  <i class="fa-regular fa-user"></i>
+                </div>
+
+                <div>
+                  <h2 data-i18n="customerInfo">Customer Information</h2>
+                  <p data-i18n="customerInfoDescription">
+                    Please enter your contact details.
+                  </p>
+                </div>
+              </div>
+
+              <div class="checkout-fields">
+                <div class="form-group">
+                  <label for="customer-name" data-i18n="fullName">
+                    Full Name
+                  </label>
+
+                  <input
+                    type="text"
+                    id="customer-name"
+                    name="name"
+                    placeholder="Enter your full name"
+                    data-i18n-placeholder="namePlaceholder"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="customer-phone" data-i18n="phoneNumber">
+                    Phone Number
+                  </label>
+
+                  <input
+                    type="tel"
+                    id="customer-phone"
+                    name="phone"
+                    placeholder="01XXXXXXXXX"
+                    data-i18n-placeholder="phonePlaceholder"
+                    pattern="01[0125][0-9]{8}"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="customer-city" data-i18n="city">
+                    City / Area
+                  </label>
+
+                  <input
+                    type="text"
+                    id="customer-city"
+                    name="city"
+                    placeholder="Enter your city"
+                    data-i18n-placeholder="cityPlaceholder"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="customer-address" data-i18n="address">
+                    Full Address
+                  </label>
+
+                  <textarea
+                    id="customer-address"
+                    name="address"
+                    rows="3"
+                    placeholder="Street, building, apartment..."
+                    data-i18n-placeholder="addressPlaceholder"
+                    required
+                  ></textarea>
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="customer-notes" data-i18n="orderNotes">
+                    Additional Notes (Optional)
+                  </label>
+
+                  <textarea
+                    id="customer-notes"
+                    name="notes"
+                    rows="3"
+                    placeholder="Any special instructions?"
+                    data-i18n-placeholder="notesPlaceholder"
+                  ></textarea>
+                </div>
+              </div>
+            </div>
+
+            <div class="checkout-notice">
+              <i class="fa-brands fa-whatsapp"></i>
+
+              <p data-i18n="whatsappNotice">
+                Your order will be sent directly to us through WhatsApp.
+              </p>
+            </div>
+          </form>
+
+          <!-- Order Summary -->
+          <aside class="order-summary">
+            <div class="checkout-card">
+              <div class="order-summary-heading">
+                <h2 data-i18n="orderSummary">Order Summary</h2>
+                <span id="checkout-item-count">0</span>
+              </div>
+
+              <div id="checkout-products" class="checkout-products">
+                <!-- Products generated by JavaScript -->
+              </div>
+
+              <div class="order-calculation">
+                <div class="calculation-row">
+                  <span data-i18n="subtotal">Subtotal</span>
+                  <strong id="checkout-subtotal">LE 0.00</strong>
+                </div>
+
+                <div class="calculation-row">
+                  <span data-i18n="shipping">Shipping</span>
+                  <strong id="checkout-shipping">LE 0.00</strong>
+                </div>
+
+                <div class="calculation-row total-row">
+                  <span data-i18n="total">Total</span>
+                  <strong id="checkout-total">LE 0.00</strong>
+                </div>
+              </div>
+
+              <button
+                type="submit"
+                form="checkout-form"
+                class="place-order-btn"
+                id="place-order-btn"
+              >
+                <span data-i18n="placeOrder">Place Order</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+
+              <p class="checkout-secure-text">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span data-i18n="checkoutSecure">
+                  Your information is safe with us.
+                </span>
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
     <script src="/js/panals.js"></script>
     <script src="/js/cart.js"></script>
     <script src="/js/wishlist.js"></script>
+    <script src="js/checkout.js"></script>
+    <script src="js/language.js"></script>
     <script type="module" src="js/search.js"></script>
   </body>
 </html>

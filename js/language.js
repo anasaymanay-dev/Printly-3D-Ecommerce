@@ -90,6 +90,29 @@ const translations = {
     sortLow: "Price: Low to High",
     sortHigh: "Price: High to Low",
     sortName: "Name: A-Z",
+
+    // check out
+    checkoutPage: "Checkout",
+    checkoutLabel: "COMPLETE YOUR ORDER",
+    checkoutTitle: "Checkout",
+    checkoutDescription:
+      "You're one step away from getting your favorite products.",
+    customerInfo: "Customer Information",
+    customerInfoDescription: "Please enter your contact details.",
+    fullName: "Full Name",
+    phoneNumber: "Phone Number",
+    city: "City / Area",
+    address: "Full Address",
+    orderNotes: "Additional Notes (Optional)",
+    namePlaceholder: "Enter your full name",
+    phonePlaceholder: "01XXXXXXXXX",
+    cityPlaceholder: "Enter your city",
+    addressPlaceholder: "Street, building, apartment...",
+    notesPlaceholder: "Any special instructions?",
+    whatsappNotice: "Your order will be sent directly to us through WhatsApp.",
+    orderSummary: "Order Summary",
+    placeOrder: "Place Order",
+    checkoutSecure: "Your information is safe with us.",
   },
 
   ar: {
@@ -182,6 +205,29 @@ const translations = {
     sortLow: "السعر: من الأقل للأعلى",
     sortHigh: "السعر: من الأعلى للأقل",
     sortName: "الاسم: أ - ي",
+
+    // check out
+    checkoutPage: "إتمام الطلب",
+    checkoutLabel: "أكمل طلبك الآن",
+    checkoutTitle: "إتمام الطلب",
+    checkoutDescription:
+      "باقي خطوة واحدة وتكون منتجاتك المفضلة في طريقها إليك.",
+    customerInfo: "بيانات العميل",
+    customerInfoDescription: "من فضلك أدخل بيانات التواصل الخاصة بك.",
+    fullName: "الاسم بالكامل",
+    phoneNumber: "رقم الهاتف",
+    city: "المدينة / المنطقة",
+    address: "العنوان بالتفصيل",
+    orderNotes: "ملاحظات إضافية (اختياري)",
+    namePlaceholder: "أدخل اسمك بالكامل",
+    phonePlaceholder: "01XXXXXXXXX",
+    cityPlaceholder: "أدخل مدينتك",
+    addressPlaceholder: "الشارع، المبنى، الشقة...",
+    notesPlaceholder: "هل لديك أي تعليمات إضافية؟",
+    whatsappNotice: "سيتم إرسال طلبك إلينا مباشرة عبر واتساب.",
+    orderSummary: "ملخص الطلب",
+    placeOrder: "تأكيد الطلب",
+    checkoutSecure: "بياناتك في أمان معنا.",
   },
 };
 
