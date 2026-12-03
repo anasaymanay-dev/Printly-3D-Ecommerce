@@ -103,6 +103,29 @@ html[dir="ltr"] .fa-arrow-right {
   transform: rotate(0deg);
 }
 
+.whatsBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25d366;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.whatsBtn i {
+  color: #fff;
+  font-size: 30px;
+}
+
+html[dir="rtl"] .whatsBtn {
+  right: calc(100% - 70px);
+}
+
 @keyframes spin {
   from {
     transform: rotate(0deg);

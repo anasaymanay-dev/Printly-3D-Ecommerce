@@ -25,10 +25,21 @@
 
 header {
   position: fixed;
+  top: 0;
+  left: 0;
   width: 100%;
   z-index: 100;
   background-color: var(--background);
-  border-bottom: 1px solid var(--border);
+  transition: all 0.35s ease;
+}
+
+header.scrolled {
+  top: 12px;
+  left: 3%;
+  width: 94%;
+  border-radius: 18px;
+  background-color: rgba(255, 248, 238, 0.97);
+  box-shadow: 0 8px 30px rgba(60, 30, 10, 0.1);
 }
 
 header .container {
